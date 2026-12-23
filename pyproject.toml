@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0", "packaging==26.4"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MarketLab"
+version = "0.1.0"
+description = "Offline market-model source archive with synthetic examples"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.5.5", "scipy==1.18.1", "pandas==3.1.2", "pydantic==2.7.4"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["marketlab", "marketlab.*"]
+exclude = ["tests", "tests.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

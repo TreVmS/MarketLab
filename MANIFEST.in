@@ -1,0 +1,4 @@
+include README.md NOTICES.md SIGNALS.md requirements.txt requirements-test.txt pyproject.toml MANIFEST.in
+recursive-include marketlab *.py
+recursive-include tests *.py
+global-exclude *.pyc

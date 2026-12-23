@@ -1,0 +1,7 @@
+# Sources and dependencies
+
+The archive contains first-party source selected for offline numerical use and small synthetic demonstrations. It does not bundle third-party wheels, source trees, datasets, model weights, or a full runtime. No blanket license is assigned by this archive. A public source snapshot by itself does not grant additional rights in its contents or in data supplied by a caller.
+
+Install the fixed packages from the Python package registry, or from a cache of those same distributions. The package versions and installation metadata identify their own applicable terms. NumPy and SciPy include notices for individual bundled components in their own distributions. Their full notices, and the notices for pandas, Pydantic and the named transitive/test/build dependencies, remain with the separately installed packages. Runtime and test version lists are in `requirements.txt` and `requirements-test.txt`; the build backend requirements are in `pyproject.toml`.
+
+Methods represented include probabilistic/deflated Sharpe analysis (Bailey and López de Prado), the Wilson interval, Benjamini–Hochberg correction, Kupiec and Christoffersen coverage diagnostics, GARCH and heterogeneous autoregressive volatility, and Hawkes point-process models. The source implements numerical methods; no external paper, record of observations or independent verification of predictive ability is included.

@@ -1,0 +1,10 @@
+# Registry requirements for the verified CPython 3.12 numerical runtime.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+pydantic==2.7.4
+pydantic-core==2.18.4
+annotated-types==0.8.0
+typing-extensions==4.16.0
+python-dateutil==4.0.0
+tzdata==2026.6
